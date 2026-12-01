@@ -26,7 +26,7 @@ $sum=0;
 for($i=1;$i<= count($points);$i++){
     $sum+=$points[$i];
 }
-echo "soucet".$sum;
+echo "soucet " .$sum;
 echo "<br>";
 $prumer =$sum/9;
-echo "prumer".$prumer;
+echo "prumer " .$prumer;

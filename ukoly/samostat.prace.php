@@ -4,9 +4,15 @@ $points[9]=24;
 $pocet=(count($points));
 $prvni=$points[0];
 $posledni=$points[9];
-
+echo "ukol-A";
 echo "pocet cisel:".$pocet;
 echo "<br>";
 echo "prvni cislo:".$prvni;
 echo "<br>";
 echo "posledni cislo:".$posledni;
+echo "ukol-B";
+echo "<ul>";
+foreach ($points as $point) {
+    echo "<li>".$point."</li>";
+}
+echo "</ul>";

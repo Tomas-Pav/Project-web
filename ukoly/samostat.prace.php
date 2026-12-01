@@ -15,6 +15,6 @@ echo "<br>";
 echo "ukol-B";
 echo "<ul>";
 foreach ($points as $point) {
-    echo "<li>".$point."</li>";
+    echo "<ol><li>".$point."</li></ol>";
 }
 echo "</ul>";

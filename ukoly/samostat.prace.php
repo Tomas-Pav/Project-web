@@ -18,3 +18,15 @@ foreach ($points as $point) {
     echo "<ol><li>".$point."</li></ol>";
 }
 echo "</ul>";
+echo "<br>";
+echo "ukol-C";
+echo "<br>";
+$sum=0;
+
+for($i=1;$i<= count($points);$i++){
+    $sum+=$points[$i];
+}
+echo "soucet".$sum;
+echo "<br>";
+$prumer =$sum/9;
+echo "prumer".$prumer;

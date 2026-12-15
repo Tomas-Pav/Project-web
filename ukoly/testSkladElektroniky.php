@@ -69,7 +69,7 @@ foreach ($prices as $price) {
 do{
 $i=7;
 echo print_r($prices[$i])."|";
-$i++;
+$i--;
 }
 while($i==0);
 

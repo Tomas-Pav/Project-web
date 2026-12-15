@@ -39,6 +39,7 @@ echo "</tfoot>";
 echo "</table>";
 $sum=0;
 $max=0;
+$delit100=0;
 $pocet_male_rozmezi=0;
 echo "<ul>";
 
@@ -54,13 +55,22 @@ foreach ($prices as $price) {
     if ($price > 500&&$price <= 1500) {
         $pocet_male_rozmezi++;
     }
+    if ($price%100==0) {
+        $delit100++;
+    }
 }
 
     echo "nejvetsi hodnota: ".$max;
     echo "prumerná cena položky".round($sum/5,2);
     echo "pocet polozek v malém rozmezí".$pocet_male_rozmezi;
+    echo "pocet delitelny 100".$delit100;
 
     echo "</ul>";
-
+do{
+$i=7;
+echo print_r($prices[$i]);
+$i++;
+}
+while($i==0);
 
 }

@@ -4,9 +4,13 @@ $prices[]=950;
 
 echo "<h1>1.Základní udaje</h1>";
 echo "<p>";
-echo "pocet prvku v poli".count($prices);
-echo $prices[0];
-echo $prices[count($prices)-1];
+echo "<br>";
+echo "pocet prvku v poli". count($prices);
+echo "<br>";
+echo "hdonota na prvním míste". $prices[0];
+echo "<br>";
+echo "hodnota na poslednim miste". $prices[count($prices)-1];
+echo "<br>";
 echo "</p>";
 echo "<table border='1'>";
 for ($j=0; $j <count($prices); $j++) {
@@ -44,10 +48,10 @@ $pocet_male_rozmezi=0;
 echo "<ul>";
 
 foreach ($prices as $price) {
-    for ($i = 1; $i <= count($prices); $i++) {
+
         $sum += $price;
 
-    }
+
 
     if ($max < $price) {
         $max = $price;
@@ -58,19 +62,22 @@ foreach ($prices as $price) {
     if ($price%100==0) {
         $delit100++;
     }
-}
-
-    echo "nejvetsi hodnota: ".$max;
-    echo "prumerná cena položky".round($sum/5,2);
-    echo "pocet polozek v malém rozmezí".$pocet_male_rozmezi;
-    echo "pocet delitelny 100".$delit100;
+}}
+    echo "<br>";
+    echo "<li>nejvetsi hodnota ". $max."</li>";
+    echo "<br>";
+    echo "<li>prumerná cena položky ". round($sum/5,2)."</li>";
+    echo "<br>";
+    echo "<li>pocet polozek v malém rozmezí ". $pocet_male_rozmezi."</li>";
+    echo "<br>";
+    echo "<li>pocet delitelny 100 = ".$delit100."</li>";
+    echo "<br>";
 
     echo "</ul>";
 do{
 $i=7;
-echo print_r($prices[$i])."|";
+echo "vypis pozpatku ".print_r($prices[$i])."|";
 $i--;
 }
 while($i==0);
 
-}

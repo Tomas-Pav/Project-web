@@ -68,7 +68,7 @@ foreach ($prices as $price) {
     echo "</ul>";
 do{
 $i=7;
-echo print_r($prices[$i]);
+echo print_r($prices[$i])."|";
 $i++;
 }
 while($i==0);
